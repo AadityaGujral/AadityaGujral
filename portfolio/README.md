@@ -12,5 +12,6 @@ Portfolio projects aligned with collections analytics, credit risk, retail and i
 | [Insurance Claims Reserving & Runoff Analytics](insurance_claims_reserving/README.md) | Python, NumPy, pandas, Matplotlib | 27,540 synthetic claims; development triangles, reserves, runoff and temporal backtests |
 | [Collections Medallion Pipeline](collections_medallion_pipeline/README.md) | PySpark, Parquet, Python | 300,000 synthetic events; Bronze/Silver/Gold, quarantine, deduplication and KPI marts |
 | [Finance Budget Variance & Contribution-Margin Model](finance_variance_model/README.md) | SQL, Python, Power BI-ready model | Multi-fact star schema; exact volume/price/cost bridge; 3,600 synthetic transactions |
+| [Two employees, one pickup queue?](pickup_queue_pooling/README.md) | Python, SQLite | Retail queue simulation; paired policy comparisons and cross-training sensitivity |
 
 All datasets are synthetic and created specifically for portfolio demonstration. No confidential employer or customer data is used.
