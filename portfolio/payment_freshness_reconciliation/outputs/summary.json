@@ -1,0 +1,59 @@
+{
+  "seed": 20261130,
+  "source_versions": 10000,
+  "target_snapshots": 7924,
+  "snapshots": [
+    {
+      "cut_hour": 24,
+      "accounts": 2000,
+      "status_counts": {
+        "matched": 1407,
+        "missing": 19,
+        "stale": 550,
+        "value_mismatch": 24
+      },
+      "present_balance_gap_cents": 8511180,
+      "missing_expected_cents": 20788861,
+      "stale_over_24h": 0
+    },
+    {
+      "cut_hour": 48,
+      "accounts": 2000,
+      "status_counts": {
+        "matched": 1346,
+        "missing": 19,
+        "stale": 606,
+        "value_mismatch": 29
+      },
+      "present_balance_gap_cents": 10023495,
+      "missing_expected_cents": 20493295,
+      "stale_over_24h": 14
+    },
+    {
+      "cut_hour": 72,
+      "accounts": 2000,
+      "status_counts": {
+        "matched": 1356,
+        "missing": 19,
+        "stale": 603,
+        "value_mismatch": 22
+      },
+      "present_balance_gap_cents": 9994996,
+      "missing_expected_cents": 20212810,
+      "stale_over_24h": 17
+    },
+    {
+      "cut_hour": 96,
+      "accounts": 2000,
+      "status_counts": {
+        "matched": 1339,
+        "missing": 19,
+        "stale": 617,
+        "value_mismatch": 25
+      },
+      "present_balance_gap_cents": 10018672,
+      "missing_expected_cents": 19942080,
+      "stale_over_24h": 13
+    }
+  ]
+}

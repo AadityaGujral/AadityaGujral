@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "row_comparisons": 8000,
+  "columns_compared": [
+    "cut_hour",
+    "account_id",
+    "expected_version",
+    "target_version",
+    "expected_cents",
+    "target_cents",
+    "status",
+    "stale_age_hours",
+    "gap_cents"
+  ],
+  "checks": [
+    "SQL/reference equality",
+    "unique account-cut grain",
+    "complete expected population",
+    "status partition totals",
+    "foreign key integrity"
+  ],
+  "input_sha256": "c256f303fb53cdea757e0364488b4ab120b81751de51eb0a2299448978e155f3",
+  "python": "3.12.14",
+  "sqlite": "3.53.1"
+}
