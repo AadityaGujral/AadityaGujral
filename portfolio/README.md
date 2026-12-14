@@ -14,5 +14,6 @@ Portfolio projects aligned with collections analytics, credit risk, retail and i
 | [Finance Budget Variance & Contribution-Margin Model](finance_variance_model/README.md) | SQL, Python, Power BI-ready model | Multi-fact star schema; exact volume/price/cost bridge; 3,600 synthetic transactions |
 | [Two employees, one pickup queue?](pickup_queue_pooling/README.md) | Python, SQLite | Retail queue simulation; paired policy comparisons and cross-training sensitivity |
 | [Payment Data Freshness & Point-in-Time Reconciliation](payment_freshness_reconciliation/README.md) | SQL, Python, SQLite | 2,000 synthetic accounts; temporal reconciliation, freshness monitoring and executable UAT |
+| [Which files should an audit team review?](audit_sampling_design/README.md) | Python, SQLite | Stratified audit sampling; review yield, weighted prevalence and interval coverage |
 
 All datasets are synthetic and created specifically for portfolio demonstration. No confidential employer or customer data is used.

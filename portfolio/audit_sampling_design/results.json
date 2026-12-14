@@ -1,0 +1,74 @@
+{
+  "frame_seed": 42,
+  "population": 10000,
+  "exceptions": 612,
+  "true_rate_pct": 6.12,
+  "replications_per_design": 1000,
+  "sqlite_version": "3.53.1",
+  "sql_checks": "PASS: counts, hits, weighted rate and variance for first draw of each design",
+  "designs": {
+    "proportional": {
+      "allocation": [
+        280,
+        100,
+        20
+      ],
+      "example": {
+        "hits": 20,
+        "raw_pct": 5.0,
+        "weighted_pct": 5.0,
+        "interval_pct": [
+          2.976,
+          7.024
+        ]
+      },
+      "mean_hits": 24.465,
+      "raw_mean_pct": 6.116,
+      "weighted_bias_pp": -0.004,
+      "weighted_rmse_pp": 1.167,
+      "interval_coverage_pct": 94.7
+    },
+    "balanced": {
+      "allocation": [
+        200,
+        130,
+        70
+      ],
+      "example": {
+        "hits": 39,
+        "raw_pct": 9.75,
+        "weighted_pct": 6.039,
+        "interval_pct": [
+          4.073,
+          8.005
+        ]
+      },
+      "mean_hits": 39.348,
+      "raw_mean_pct": 9.837,
+      "weighted_bias_pp": -0.007,
+      "weighted_rmse_pp": 1.12,
+      "interval_coverage_pct": 93.4
+    },
+    "high_focus": {
+      "allocation": [
+        80,
+        120,
+        200
+      ],
+      "example": {
+        "hits": 74,
+        "raw_pct": 18.5,
+        "weighted_pct": 6.85,
+        "interval_pct": [
+          3.978,
+          9.722
+        ]
+      },
+      "mean_hits": 72.197,
+      "raw_mean_pct": 18.049,
+      "weighted_bias_pp": 0.045,
+      "weighted_rmse_pp": 1.514,
+      "interval_coverage_pct": 90.5
+    }
+  }
+}
